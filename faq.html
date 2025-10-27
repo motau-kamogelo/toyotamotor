@@ -2,13 +2,38 @@
 <html>
     <head>
         <title>Toyota Motor | FAQ</title>
+        
+        <link rel="stylesheet" href="css/mystyle.css">
+
+        <script>
+            function change_content(){
+                document.getElementById("change").innerHTML = "This is Internal JS";
+            }
+        </script>
+
+        <script src="js/myscript.js"></script>
     </head>
     <body>
         <a href="index.html">Home</a>
         <a href="about.html">About</a>
         <a href="services.html">Services</a>
         <a href="contact.html">Contact</a>
-        <a href="faq.html">FAQ</a>
-        <h1>FAQ</h1>
+        <a class="tebogo" href="faq.html">FAQ</a>
+        <h1 class="main-heading">FAQ</h1>
+
+        <button onclick="document.getElementById('change').innerHTML = 'This is inline JS'">Inline JS</button>
+
+        <button onclick="change_content()">Internal JS</button>
+
+        <button onclick="dynamic()">External JS</button>
+
+        <p id="change"></p>
+
+        <input name="weight" type="number" id="weight" placeholder="Weight (kg)" />
+        <input name="height" type="number" id="height" placeholder="Height (m)" />
+
+        <button onclick="calculateBMI()">Calculate BMI</button>
+        <p id="results"></p>
+
     </body>
 </html>
